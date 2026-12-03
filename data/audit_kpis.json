@@ -1,0 +1,25 @@
+{
+  "total_legacy_records": 540,
+  "unique_standardized_skus": 448,
+  "duplicate_records_found": 92,
+  "duplicate_rate_pct": 17.0,
+  "duplicate_inventory_value_usd": 3554289.33,
+  "records_needing_spec_enrichment": 45,
+  "before_standard_naming_pct": 0.0,
+  "after_standard_naming_pct": 100.0,
+  "before_valid_category_pct": 83.9,
+  "after_valid_category_pct": 100.0,
+  "before_valid_uom_pct": 92.8,
+  "after_valid_uom_pct": 100.0,
+  "before_unique_rate_pct": 83.0,
+  "category_distribution": {
+    "Fasteners": 120,
+    "Seals": 68,
+    "Hydraulics": 61,
+    "Electrical": 53,
+    "Pneumatics": 43,
+    "Bearings": 40,
+    "Raw Materials": 34,
+    "Packaging": 29
+  }
+}

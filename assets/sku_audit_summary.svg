@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="480" viewBox="0 0 960 480" font-family="Segoe UI, -apple-system, Arial, sans-serif">
+  <rect width="960" height="480" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5" />
+  <rect width="960" height="68" rx="14" fill="#0F172A" />
+  <rect y="50" width="960" height="18" fill="#0F172A" />
+  <text x="32" y="34" font-size="20" font-weight="700" fill="#FFFFFF">Industrial SKU Standardization &amp; Traceability Audit Summary</text>
+  <text x="32" y="54" font-size="12" fill="#94A3B8">Structured Intelligent Coding ([CAT]-[SUB]-[MAT]-[DIM]-[SEQ]) | Automated Gap &amp; Duplicate Detection</text>
+
+  <!-- KPI Cards -->
+  <rect x="32" y="86" width="212" height="72" rx="10" fill="#EFF6FF" stroke="#BFDBFE" />
+  <text x="48" y="109" font-size="11" font-weight="600" fill="#1D4ED8">LEGACY SKUs AUDITED</text>
+  <text x="48" y="140" font-size="25" font-weight="800" fill="#0F172A">540</text>
+  <text x="115" y="140" font-size="11" fill="#475569">across 4 warehouses</text>
+
+  <rect x="260" y="86" width="212" height="72" rx="10" fill="#FEF2F2" stroke="#FECACA" />
+  <text x="276" y="109" font-size="11" font-weight="600" fill="#B91C1C">DUPLICATES DETECTED</text>
+  <text x="276" y="140" font-size="25" font-weight="800" fill="#0F172A">92</text>
+  <text x="328" y="140" font-size="11" fill="#475569">(17.0% of catalog)</text>
+
+  <rect x="488" y="86" width="212" height="72" rx="10" fill="#ECFDF5" stroke="#A7F3D0" />
+  <text x="504" y="109" font-size="11" font-weight="600" fill="#047857">CLEAN MASTER SKUs</text>
+  <text x="504" y="140" font-size="25" font-weight="800" fill="#0F172A">448</text>
+  <text x="568" y="140" font-size="11" fill="#475569">100% standardized</text>
+
+  <rect x="716" y="86" width="212" height="72" rx="10" fill="#FEF3C7" stroke="#FDE68A" />
+  <text x="732" y="109" font-size="11" font-weight="600" fill="#B45309">SPEC GAPS FLAGGED</text>
+  <text x="732" y="140" font-size="25" font-weight="800" fill="#0F172A">45</text>
+  <text x="782" y="140" font-size="11" fill="#475569">missing mat/dim</text>
+
+  <!-- Left Panel -->
+  <text x="36" y="196" font-size="14" font-weight="700" fill="#0F172A">Standardized SKU Distribution by Category</text>
+  <text x="36" y="229" font-size="11.5" font-weight="600" fill="#1E293B">Fasteners</text><rect x="148" y="215" width="240" height="19" rx="4" fill="#2563EB" /><text x="396" y="228" font-size="11" fill="#475569">120 SKUs</text><text x="36" y="259" font-size="11.5" font-weight="600" fill="#1E293B">Seals</text><rect x="148" y="245" width="136" height="19" rx="4" fill="#0891B2" /><text x="292" y="258" font-size="11" fill="#475569">68 SKUs</text><text x="36" y="289" font-size="11.5" font-weight="600" fill="#1E293B">Hydraulics</text><rect x="148" y="275" width="122" height="19" rx="4" fill="#059669" /><text x="278" y="288" font-size="11" fill="#475569">61 SKUs</text><text x="36" y="319" font-size="11.5" font-weight="600" fill="#1E293B">Electrical</text><rect x="148" y="305" width="106" height="19" rx="4" fill="#7C3AED" /><text x="262" y="318" font-size="11" fill="#475569">53 SKUs</text><text x="36" y="349" font-size="11.5" font-weight="600" fill="#1E293B">Pneumatics</text><rect x="148" y="335" width="86" height="19" rx="4" fill="#D97706" /><text x="242" y="348" font-size="11" fill="#475569">43 SKUs</text><text x="36" y="379" font-size="11.5" font-weight="600" fill="#1E293B">Bearings</text><rect x="148" y="365" width="80" height="19" rx="4" fill="#DC2626" /><text x="236" y="378" font-size="11" fill="#475569">40 SKUs</text><text x="36" y="409" font-size="11.5" font-weight="600" fill="#1E293B">Raw Materials</text><rect x="148" y="395" width="68" height="19" rx="4" fill="#4F46E5" /><text x="224" y="408" font-size="11" fill="#475569">34 SKUs</text><text x="36" y="439" font-size="11.5" font-weight="600" fill="#1E293B">Packaging</text><rect x="148" y="425" width="58" height="19" rx="4" fill="#0D9488" /><text x="214" y="438" font-size="11" fill="#475569">29 SKUs</text>
+
+  <!-- Right Panel -->
+  <line x1="485" y1="180" x2="485" y2="458" stroke="#E2E8F0" stroke-width="1" />
+  <text x="510" y="196" font-size="14" font-weight="700" fill="#0F172A">Data Quality &amp; Traceability: Before vs. After</text>
+  <text x="510" y="218" font-size="12" font-weight="700" fill="#1E293B">Standardized Naming</text><rect x="510" y="226" width="0" height="14" rx="3" fill="#CBD5E1" /><text x="518" y="237" font-size="10.5" fill="#64748B">Before: 0.0%</text><rect x="510" y="244" width="320" height="14" rx="3" fill="#10B981" /><text x="838" y="255" font-size="10.5" font-weight="700" fill="#047857">After: 100.0%</text><text x="510" y="278" font-size="12" font-weight="700" fill="#1E293B">Valid Category Tag</text><rect x="510" y="286" width="268" height="14" rx="3" fill="#CBD5E1" /><text x="786" y="297" font-size="10.5" fill="#64748B">Before: 83.9%</text><rect x="510" y="304" width="320" height="14" rx="3" fill="#10B981" /><text x="838" y="315" font-size="10.5" font-weight="700" fill="#047857">After: 100.0%</text><text x="510" y="338" font-size="12" font-weight="700" fill="#1E293B">Valid Unit of Measure</text><rect x="510" y="346" width="296" height="14" rx="3" fill="#CBD5E1" /><text x="814" y="357" font-size="10.5" fill="#64748B">Before: 92.8%</text><rect x="510" y="364" width="320" height="14" rx="3" fill="#10B981" /><text x="838" y="375" font-size="10.5" font-weight="700" fill="#047857">After: 100.0%</text><text x="510" y="398" font-size="12" font-weight="700" fill="#1E293B">Duplicate-Free Rate</text><rect x="510" y="406" width="265" height="14" rx="3" fill="#CBD5E1" /><text x="783" y="417" font-size="10.5" fill="#64748B">Before: 83.0%</text><rect x="510" y="424" width="320" height="14" rx="3" fill="#10B981" /><text x="838" y="435" font-size="10.5" font-weight="700" fill="#047857">After: 100.0%</text>
+</svg>
